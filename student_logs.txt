@@ -1,0 +1,11 @@
+Study Today: 1 hours
+Study Yesterday: 3 hours
+Sitting Study: 1 hours
+Physical Activity: No
+Sleep Hours: 4 hours
+Meals Taken: 2 meals
+Pending Assignments: 4
+Days Left For Exam: 13 days
+Stress Level: 2/10
+Unmotivated: No
+---
