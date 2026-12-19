@@ -179,6 +179,6 @@ This tool is an educational project. Its scores are heuristic estimates and are 
 
 ## Author
 
-**Your Name**
-Your Program, Your University
-[LinkedIn](https://linkedin.com/in/your-profile) | [GitHub](https://github.com/your-username) | your.email@example.com
+**Anas Afridi**
+BSCS, Pak-Austria Fachhochschule: Institute of Applied Sciences and Technology
+[LinkedIn](https://www.linkedin.com/in/anas-afridi-2a411929b/) | [GitHub](AnasAfridi01) | aanasafridi01@gmail.com
